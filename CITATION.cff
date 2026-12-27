@@ -1,0 +1,52 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《青木流眼療書》（日本眼科寫本，千葉大學附屬圖書館亥鼻分館，國書 300054624） / Aoki-ryū ganryōsho — An Illustrated Japanese Manuscript on Eye Diseases (Chiba 55254)",
+  "url": "https://github.com/poplolioi11/chiba-300054624-aoki-ryu-ganryosho/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-28",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "眼科",
+    "Ophthalmology",
+    "眼科史",
+    "History of ophthalmology",
+    "眼疾",
+    "Eye diseases",
+    "眼部圖像",
+    "Eye illustrations",
+    "醫學插圖",
+    "Medical illustration",
+    "醫學教育",
+    "Medical education",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "東亞醫學",
+    "East Asian medicine",
+    "醫書傳承",
+    "Transmission of medical texts",
+    "日本古籍",
+    "Early Japanese books",
+    "寫本",
+    "Manuscripts",
+    "片假名",
+    "Katakana",
+    "數位人文",
+    "Digital humanities",
+    "青木流眼療書",
+    "Aoki-ryū ganryōsho",
+    "千葉大學",
+    "Chiba University"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300054624-aoki-ryu-ganryosho",
+  "license": "CC-BY-4.0"
+}

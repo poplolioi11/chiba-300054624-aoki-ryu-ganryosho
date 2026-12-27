@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《青木流眼療書》（日本眼科寫本，千葉大學附屬圖書館亥鼻分館，國書 300054624） / Aoki-ryū ganryōsho — An Illustrated Japanese Manuscript on Eye Diseases (Chiba 55254)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300054624-aoki-ryu-ganryosho/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「青木流眼療書」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300054624">55254</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〔 〕標小字及夾注，雙行作〔右｜左〕。〖 〗為暫讀，□ 為未辨。保留漢字、假名及句點。 Each ab represents one transcription unit. Nine captions each span two units. The three columns on the inside back cover are marked as labels. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="ja" xml:space="preserve"><body><div><head>青木流眼療書</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/2"/>
+<ab xml:id="c003L01" type="column" n="L01">一ケト云ハ目頭ヨリ赤ワタ出テ目之中惣テ</ab>
+<ab xml:id="c003L02" type="column" n="L02">赤筋掛ル之圖アリ</ab>
+<ab xml:id="c003L03" type="column" n="L03">大<unclear>民</unclear>曰努肉攀睛之症</ab>
+<ab xml:id="c003L04" type="column" n="L04">石膏散</ab>
+<ab xml:id="c003L05" type="column" n="L05">石膏<hi rend="bracketed">二分</hi>　竜脳<hi rend="bracketed">二分</hi>　广香<hi rend="bracketed">五厘</hi>　煙硝<hi rend="bracketed">六分</hi></ab>
+<ab xml:id="c003L06" type="column" n="L06">右四味極末ニシテ用ユ</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">ヤミ目ノ圖</ab>
+<ab xml:id="c004R02" type="column" n="R02">竜脳香</ab>
+<ab xml:id="c004R03" type="column" n="R03">屛風<hi rend="bracketed">二両</hi>　芍<unclear>茉</unclear><hi rend="bracketed">同</hi>　車前<hi rend="bracketed">一両</hi>　石膏<hi rend="bracketed">同</hi>　薄荷<hi rend="bracketed">同</hi></ab>
+<ab xml:id="c004R04" type="column" n="R04">古銭<hi rend="bracketed">十箇</hi>　アカサヒ　ハロヘ<hi rend="bracketed">同</hi>　右八味<unclear>水</unclear>天目ニ</ab>
+<ab xml:id="c004R05" type="column" n="R05">五盃入一盃ニ煎シ查去残汁ヲ半分スキマテ煎</ab>
+<ab xml:id="c004R06" type="column" n="R06">ヨリサマシ竜脳<hi rend="bracketed">一分</hi>葛粉<hi rend="bracketed">二分</hi>クワヘ湯センニシ</ab>
+<ab xml:id="c004R07" type="column" n="R07">煉ツメル</ab>
+<ab xml:id="c004L01" type="column" n="L01">奇真膏</ab>
+<ab xml:id="c004L02" type="column" n="L02">竜脳<hi rend="bracketed">二分｜五厘</hi>　广香<hi rend="bracketed">五厘</hi>　辰砂<hi rend="bracketed">一分</hi>　白鳥<hi rend="bracketed">丁子木皮ヲ｜白鳥皮ト云</hi>香<hi rend="bracketed">二分｜五厘</hi>　明ハン<hi rend="bracketed">一分｜五厘</hi></ab>
+<ab xml:id="c004L03" type="column" n="L03">石膏<hi rend="bracketed">五分</hi>　右六味極末ニシ蜜ヲ以テ煉用ユ</ab>
+<ab xml:id="c004L04" type="column" n="L04">虎内散</ab>
+<ab xml:id="c004L05" type="column" n="L05">明石<hi rend="bracketed">二分｜五厘</hi>　胡粉<hi rend="bracketed">二分｜五厘</hi>　竜脳　白鳥香<hi rend="bracketed">各ホ分</hi></ab>
+<ab xml:id="c004L06" type="column" n="L06">右五味極末ニシ水ヲ以ユルリト煉合用一日ニ三度</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">宛可用</ab>
+<ab xml:id="c005R02" type="column" n="R02">一外障之事目ノ中白物掛ルナリ月ノ輪ノ外障ト云</ab>
+<ab xml:id="c005R03" type="column" n="R03">ハ則月輪ノ如ク黒眼之上ヘ掛ルナリ</ab>
+<ab xml:id="c005R04" type="column" n="R04"><hi rend="bracketed">此翳下ヨリ｜瞳子ニ向テ</hi><hi rend="bracketed">上ル也此圖｜甚疑シ</hi>　月ノ輪ノ外障<hi rend="bracketed">是輪月翳也</hi></ab>
+<ab xml:id="c005R05" type="column" n="R05">三石散</ab>
+<ab xml:id="c005R06" type="column" n="R06">石膏　竜脳　鳳砂<hi rend="bracketed">各一分</hi>　烟硝　葛粉<hi rend="bracketed">各二分</hi></ab>
+<ab xml:id="c005R07" type="column" n="R07">右五味極末ニシ用焼芦眼石<hi rend="bracketed">一分</hi>加ヘ尤良</ab>
+<ab xml:id="c005L01" type="column" n="L01">四金膏　折目ニ用</ab>
+<ab xml:id="c005L02" type="column" n="L02">虎内<hi rend="bracketed">一分五厘</hi>　白丁香　广香　竜脳<hi rend="bracketed">各一分</hi></ab>
+<ab xml:id="c005L03" type="column" n="L03">右極末ニシ蜜ヲ以煉用</ab>
+<ab xml:id="c005L04" type="column" n="L04">一切眼病洗薬</ab>
+<ab xml:id="c005L05" type="column" n="L05">石葛　黄連　黄柏　山梔子　車前子</ab>
+<ab xml:id="c005L06" type="column" n="L06">エン硝　スイカツラ　右七味咬咀シ各ホ分五合ヲ加ヘ</ab>
+<ab xml:id="c005L07" type="column" n="L07">煎少冷方シ用ユ</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">辰砂散</ab>
+<ab xml:id="c006R02" type="column" n="R02">辰砂　石膏　軽粉　石决明<hi rend="bracketed">焼合｜一分</hi>　古<unclear>落</unclear><hi rend="bracketed">二分</hi></ab>
+<ab xml:id="c006R03" type="column" n="R03">右五味極末ニシ一日三度宛用</ab>
+<ab xml:id="c006R04" type="column" n="R04">如此星目モ有</ab>
+<ab xml:id="c006R05" type="column" n="R05"><hi rend="bracketed">如此星ハ木治黒眼ノホマス｜星浮上リタルハ可治</hi></ab>
+<ab xml:id="c006R06" type="column" n="R06"><hi rend="bracketed">突目如此者ヌルキ湯ニテ洗其後黄柏灯｜心山梔子各ホ分煎洗而後指<unclear>茉</unclear></hi></ab>
+<ab xml:id="c006L01" type="column" n="L01"><hi rend="bracketed">突目瞳子ニアタリタルハ｜不治見様肝要ナリ</hi></ab>
+<ab xml:id="c006L02" type="column" n="L02"><hi rend="bracketed">外障如此アツキ湯ニテ｜一日ニ三度宛洗其後指<unclear>茉</unclear>良</hi></ab>
+<ab xml:id="c006L03" type="column" n="L03"><hi rend="bracketed">糸マケノ圖｜是赤脉眼也</hi></ab>
+<ab xml:id="c006L04" type="column" n="L04"><hi rend="bracketed">如此星カ外障カ瞳子｜掛黒眼ヒキリ成モノ不治</hi></ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01"><hi rend="bracketed">イモ目是モ瞳子サエ｜正ケレハ治スヘシ</hi></ab>
+<ab xml:id="c007R02" type="column" n="R02"><hi rend="bracketed">虚眼老眼ハ白眼黄ナル｜モアリ青キモアリ</hi></ab>
+<ab xml:id="c007R03" type="column" n="R03"><hi rend="bracketed">血目目フチ白眼マテ｜赤シ</hi></ab>
+<ab xml:id="c007R04" type="column" n="R04">一虚眼老眼者先六味丸ヲ用而後指<unclear>茉</unclear>良尤膏</ab>
+<ab xml:id="c007R05" type="column" n="R05">旨之穴ニ灸ス</ab>
+<ab xml:id="c007L01" type="column" n="L01">一痃癖目ハ上エ白キ様ニテ底赤ミ有物之</ab>
+<ab xml:id="c007L02" type="column" n="L02">一虫目ハ甚痒ク目フチ赤ク爛ル者之必小児ニ多シ</ab>
+<ab xml:id="c007L03" type="column" n="L03">一小児痛目ハ白眼青キモノ之</ab>
+<ab xml:id="c007L04" type="column" n="L04">一マケ目　外障　瘡毒目　ヤミ目　糸マケ　突目</ab>
+<ab xml:id="c007L05" type="column" n="L05">星目　血目　イモ目　以上九種ハ上気ノ目ナ</ab>
+<ab xml:id="c007L06" type="column" n="L06">リ故ニ目色赤シ其外赤キハ大抵上気ナリ</ab>
+<ab xml:id="c007L07" type="column" n="L07">膏旨　三俞　肩井　肝俞　脾俞　下陵</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">右六穴何レノ目ニモ尤奇効有リ</ab>
+<ab xml:id="c008R02" type="column" n="R02">明天散　星目血フクレ霞目ニ</ab>
+<ab xml:id="c008R03" type="column" n="R03">鳥賊<hi rend="bracketed">焼</hi>　蛇骨<hi rend="bracketed">焼</hi>　牡蠣<hi rend="bracketed">焼各二分</hi>　虎内<hi rend="bracketed">一分</hi>　鹿角<hi rend="bracketed">焼一分</hi></ab>
+<ab xml:id="c008R04" type="column" n="R04">广香<hi rend="bracketed">五厘</hi>　烟硝<hi rend="bracketed">三厘</hi>　右七味極末ニシ一日ニ五度宛用</ab>
+<ab xml:id="c008R05" type="column" n="R05">黒石膏<hi rend="bracketed">第一外障｜アミ目　血目タヽレ目</hi></ab>
+<ab xml:id="c008R06" type="column" n="R06">金薄<hi rend="bracketed">二枚</hi>　广香<hi rend="bracketed">五厘</hi>　白丁香<hi rend="bracketed">六分</hi>　石膏<hi rend="bracketed">焼二分</hi></ab>
+<ab xml:id="c008R07" type="column" n="R07">軽粉<hi rend="bracketed">一分</hi>　石决明<hi rend="bracketed">一分</hi>　右六味極末シ蜜ヲ以煉用一</ab>
+<ab xml:id="c008L01" type="column" n="L01">七日之間毎日五度モ十度モ指ヘシ</ab>
+<ab xml:id="c008L02" type="column" n="L02">清眼膏</ab>
+<ab xml:id="c008L03" type="column" n="L03">竜脳<hi rend="bracketed">一分五厘</hi>　广香<hi rend="bracketed">五厘</hi>　辰砂<hi rend="bracketed">一分</hi>　石膏<hi rend="bracketed">二分</hi></ab>
+<ab xml:id="c008L04" type="column" n="L04">雀梅<hi rend="bracketed">二分</hi>　芦肝石<hi rend="bracketed">焼四分</hi>　右六味極末シ蜜ヲ以煉用</ab>
+<ab xml:id="c008L05" type="column" n="L05">雲州膏　血目　痃癖目　虫　霞目　爛目</ab>
+<ab xml:id="c008L06" type="column" n="L06">竜脳<hi rend="bracketed">一分</hi>　广香<hi rend="bracketed">一分</hi>　片脳<hi rend="bracketed">五厘</hi>　石膏<hi rend="bracketed">一両</hi>　雀梅<hi rend="bracketed">一分</hi></ab>
+<ab xml:id="c008L07" type="column" n="L07">芦肝石<hi rend="bracketed">焼一両</hi>　右六味極末ニシ蜜ヲ以煉用</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">金龍膏</ab>
+<ab xml:id="c009R02" type="column" n="R02">石膏<hi rend="bracketed">焼</hi>　芦眼石<hi rend="bracketed">焼各｜一両</hi>　光明朱<hi rend="bracketed">二分</hi>　竜脳<hi rend="bracketed">一分</hi></ab>
+<ab xml:id="c009R03" type="column" n="R03">广香<hi rend="bracketed">一分</hi>　片脳<hi rend="bracketed">一分</hi>　真　右七味極末シ蜜ヲ以煉用</ab>
+<ab xml:id="c009R04" type="column" n="R04">水珠膏　老眼　霞目　雀目　虚目</ab>
+<ab xml:id="c009R05" type="column" n="R05">明石<hi rend="bracketed">一銭目</hi>　竜脳<hi rend="bracketed">一分</hi>　真珠<hi rend="bracketed">二分</hi>　辰砂<hi rend="bracketed">二分</hi>　草<unclear>撥</unclear><hi rend="bracketed">五厘</hi></ab>
+<ab xml:id="c009R06" type="column" n="R06">右五味極末ニシ蜜ヲ以煉用</ab>
+<ab xml:id="c009R07" type="column" n="R07">金水膏　瘡毒目　小児痛虫ノ目ニ用</ab>
+<ab xml:id="c009L01" type="column" n="L01">竜脳<hi rend="bracketed">三分</hi>　广香<hi rend="bracketed">二分</hi>　蛇骨<hi rend="bracketed">焼二分</hi>　胡粉<hi rend="bracketed">五分</hi></ab>
+<ab xml:id="c009L02" type="column" n="L02">古<unclear>礬</unclear><hi rend="bracketed">二分</hi>　右五味極末ニシ蜜ヲ以煉用</ab>
+<ab xml:id="c009L03" type="column" n="L03">神仙膏　痘瘡　風眼ホニテ難治ニ用</ab>
+<ab xml:id="c009L04" type="column" n="L04">寒水石　芦肝石　石膏　鵬砂<hi rend="bracketed">焼一両</hi>　竜脳</ab>
+<ab xml:id="c009L05" type="column" n="L05">片脳　真珠　古ハン<hi rend="bracketed">各二分</hi>　朱<hi rend="bracketed">三分</hi>　右九味極末シ</ab>
+<ab xml:id="c009L06" type="column" n="L06">蜜ヲ以煉用</ab>
+<ab xml:id="c009L07" type="column" n="L07">以上小鹿田代喜三法印傳</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">病物　好物之㕝</ab>
+<ab xml:id="c010R02" type="column" n="R02">一<unclear>榧</unclear>　山芋　胡麻　麦　赤小豆　茶　串貝</ab>
+<ab xml:id="c010R03" type="column" n="R03">款冬　串柿　茗荷　枸杞　クヱキ　イリコ　大根</ab>
+<ab xml:id="c010R04" type="column" n="R04">干菜　人参　鯛　鰈　鱧　兔　爪</ab>
+<ab xml:id="c010R05" type="column" n="R05">禁物之㕝</ab>
+<ab xml:id="c010R06" type="column" n="R06">一烟ニ當ル㕝　日ヲ見ル㕝　雪ヲ見ル㕝　風ニ當ル㕝</ab>
+<ab xml:id="c010R07" type="column" n="R07">夜話　立腹　房㕝　餅　蕨　麵類　蒜内<hi rend="bracketed">ニンニク</hi></ab>
+<ab xml:id="c010L01" type="column" n="L01">葱白　生姜　芥子　山椒　胡椒　唐辛</ab>
+<ab xml:id="c010L02" type="column" n="L02">酒　酢　塩辛物　茄子<hi rend="bracketed">アクヲ｜出テ可シ</hi>　生栗　大根</ab>
+<ab xml:id="c010L03" type="column" n="L03">川魚　鳥類　海老　鮹　大魚之類　畜獣</ab>
+<ab xml:id="c010L04" type="column" n="L04">以上</ab>
+<ab xml:id="c010L05" type="column" n="L05">病者應用方</ab>
+<ab xml:id="c010L06" type="column" n="L06">防風通聖散　治風眼</ab>
+<ab xml:id="c010L07" type="column" n="L07">防爪　川芎　當<unclear>飯</unclear>　芍茉　連翹　薄荷</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">广黄　石膏　桔梗　黄芩　白术　梔子</ab>
+<ab xml:id="c011R02" type="column" n="R02">荊芥　滑石　大黄　柴胡<hi rend="bracketed">各ホ｜分</hi>　甘艸<hi rend="bracketed">少</hi></ab>
+<ab xml:id="c011R03" type="column" n="R03">右調合生姜三片煎用風眼者脉浮數ニシ頭</ab>
+<ab xml:id="c011R04" type="column" n="R04">痛目疼目之内<unclear>挟</unclear>強</ab>
+<ab xml:id="c011R05" type="column" n="R05">補元湯　治虚眼</ab>
+<ab xml:id="c011R06" type="column" n="R06">黄柏　黄耆　人参　枸杞子　决明子</ab>
+<ab xml:id="c011R07" type="column" n="R07">熟地　肉桂　附子　當皈　白术</ab>
+<ab xml:id="c011L01" type="column" n="L01">檳榔<hi rend="bracketed">各ホ｜分</hi>　甘艸<hi rend="bracketed">少</hi>少　右調<unclear>茉</unclear>生姜一片入煎服</ab>
+<ab xml:id="c011L02" type="column" n="L02">下気湯　マケ目　ヤミ目</ab>
+<ab xml:id="c011L03" type="column" n="L03">黄連　黄芩　黄柏　山梔　竜脳　柴胡</ab>
+<ab xml:id="c011L04" type="column" n="L04">前胡　桔梗　川芎　防爪　荊芥　羌活</ab>
+<ab xml:id="c011L05" type="column" n="L05">独活<hi rend="bracketed">各ホ｜分</hi>　甘艸<hi rend="bracketed">少</hi>　右調合生姜二片入煎用</ab>
+<ab xml:id="c011L06" type="column" n="L06">流気湯　治諸眼</ab>
+<ab xml:id="c011L07" type="column" n="L07">黄耆　人参　白术　當皈　陳皮　柴胡</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">升广　防風　菊花　黄柏<hi rend="bracketed">各ホ｜分</hi>　甘艸<hi rend="bracketed">少</hi></ab>
+<ab xml:id="c012R02" type="column" n="R02">右調合生姜一片入水煎服</ab>
+<ab xml:id="c012R03" type="column" n="R03">是蟹暗之圖</ab>
+<ab xml:id="c012R04" type="column" n="R04">爛目赤粉散主之</ab>
+<ab xml:id="c012R05" type="column" n="R05">虫膜實梅丹主之</ab>
+<ab xml:id="c012L01" type="column" n="L01">風毒膜大辰砂散主之</ab>
+<ab xml:id="c012L02" type="column" n="L02"><hi rend="bracketed">大膜トモ外肉膜トモ云肉退散主之｜此症目頭ヨリ瘀肉出テ瞳子ニ吸付</hi></ab>
+<ab xml:id="c012L03" type="column" n="L03"><hi rend="bracketed">入早ク掛針ニ彼肉ヲ掛鋏ニテ切取｜其跡ニアツ金ヲ用ヒヨ</hi></ab>
+<ab xml:id="c012L04" type="column" n="L04"><hi rend="bracketed">目蛭目頭又目尻ヨリモ蛭出テ瞳子｜ニ吸付入治同前或又不切㕝モ有三味散ヲ用</hi></ab>
+<ab xml:id="c012L05" type="column" n="L05"><hi rend="bracketed">目耳ハ黒眼之中ニ先キ太ニシ木細キ肉出是｜云也　針焼金ヲ忌鳥衣散治之</hi></ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01"><hi rend="bracketed">藤膜ハ白眼血筋之カラミテ藤枝ヲ交リタル形｜ノ如シ故ニ名トス有日而後ヌル金アツ金ヲ用或血</hi></ab>
+<ab xml:id="c013R02" type="column" n="R02">ヲモ取广香散</ab>
+<ab xml:id="c013R03" type="column" n="R03"><hi rend="bracketed">薄膜ハ瞳子ヲ包色薄黒黄赤ヲ交エテ斑也｜針焼金ヲ忌</hi></ab>
+<ab xml:id="c013R04" type="column" n="R04"><hi rend="bracketed">閉膜ハ眼中常ニ薄赤ク脂ヲ出シ必閉ル之ヌル金｜ヲ用血筋出ハ熱金ヲ用百中散曰此茉百發百</hi></ab>
+<ab xml:id="c013R05" type="column" n="R05">中ノ功以名トス五百散トモ名付</ab>
+<ab xml:id="c013R06" type="column" n="R06"><hi rend="bracketed">白膜ハ虚眼之目ノ中常ノ如クニシ時々痒ク俄ニ少モ｜見エヌ㕝有ヌル金ヲ少ク強メ用血筋出治金竜膏</hi></ab>
+<ab xml:id="c013R07" type="column" n="R07">主之</ab>
+<ab xml:id="c013L01" type="column" n="L01"><hi rend="bracketed">峯雲ハ上ヨリ膜ノ掛ルヲ云谷雲ハ下ヨリ膜ノ｜掛ルヲ云ヌル金ヲ用ヒ血集ヲ取ヘシ夜叉散主之</hi></ab>
+<ab xml:id="c013L02" type="column" n="L02"><hi rend="bracketed">中障ハ眼包腫テ熟柿ノ如痛百針ヲ以テ指カ如シ｜悪血塩サスカ如閉ントスレハ明ヲ取頭痛喉乾ク</hi></ab>
+<ab xml:id="c013L03" type="column" n="L03">針或ハ焼金ヲ忌大脳子散主之</ab>
+<ab xml:id="c013L04" type="column" n="L04"><hi rend="bracketed">外障ハ只トンミリトカスミタルヲ云｜真珠散治之</hi></ab>
+<ab xml:id="c013L05" type="column" n="L05"><hi rend="bracketed">シラツキハ形青天ニ白雲乱タル如ク黒眼ノ｜中ニ村立出ルナリ初ハ星目ニ似リ茉方退星</hi></ab>
+<ab xml:id="c013L06" type="column" n="L06">散ニツハノ糞黒焼ニシ交用</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01"><hi rend="bracketed">目瘡ハ黒白ノ間ニ星ノ如キ物一寸出ル之易治尤｜度々出ハ外障ト成退瘡散ヲ灯心ノ先ニ付彼出</hi></ab>
+<ab xml:id="c014R02" type="column" n="R02">物付ルナリ</ab>
+<ab xml:id="c014R03" type="column" n="R03"><hi rend="bracketed">月ノ輪ハ瞳ノ股ニ三ケ月如キ物出ル之只瞳ニ｜掛リタルハ難治尤眼中ハ常如シ是モ虚眼</hi></ab>
+<ab xml:id="c014R04" type="column" n="R04">ナリ真珠散或白香散用ユ</ab>
+<ab xml:id="c014R05" type="column" n="R05"><hi rend="bracketed">痛目目頭赤ク起臥ニ脂ヲ出シマハユカルモ｜ノ也　赤石散治之</hi></ab>
+<ab xml:id="c014R06" type="column" n="R06"><hi rend="bracketed">内障ハ瞳子ニ五色見尤白青ノ二ツハ程ヘテ黒｜白ノ際ヨリ瞳子ヘ向ケ針ヲ五六分サス二ツ三ツ</hi></ab>
+<ab xml:id="c014R07" type="column" n="R07"><hi rend="bracketed">ヲトラシ後膿ヲ出シ良針刺時ハ瞳一倍ニ色｜付時之十闇一明之症也</hi></ab>
+<ab xml:id="c014L01" type="column" n="L01">眼目治集</ab>
+<ab xml:id="c014L02" type="column" n="L02">赤粉散　是ハ爛目ノ茉ナリ此症草枯ヨリ發</ab>
+<ab xml:id="c014L03" type="column" n="L03">㕝大略平病治シ俄痒涙タリ悪血アツマリ目細</ab>
+<ab xml:id="c014L04" type="column" n="L04">ク成後ニハ遠見㕝成カタク常ニヤニヲ出ス治方</ab>
+<ab xml:id="c014L05" type="column" n="L05">ヌル金第一也茉方ハ</ab>
+<ab xml:id="c014L06" type="column" n="L06">赤粉散</ab>
+<ab xml:id="c014L07" type="column" n="L07">赤粉<hi rend="bracketed">大</hi>　明礬<hi rend="bracketed">少</hi>　右二味極末シ用防風湯ニテ洗</ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">其後掛</ab>
+<ab xml:id="c015R02" type="column" n="R02">防風湯</ab>
+<ab xml:id="c015R03" type="column" n="R03">防爪　當皈　五倍子　柘榴皮　淡竹葉　ハコヘ</ab>
+<ab xml:id="c015R04" type="column" n="R04">各等分加常煎先洗神効尤加意圓ヲ用テ良</ab>
+<ab xml:id="c015R05" type="column" n="R05">加意圓</ab>
+<ab xml:id="c015R06" type="column" n="R06">黄芩　川芎　當皈　麒麟血　防爪　芍茉　白术</ab>
+<ab xml:id="c015R07" type="column" n="R07">白芷　人参　已上ホ分細末シ蜜丸シ用</ab>
+<ab xml:id="c015L01" type="column" n="L01">實梅丹　是ハ虫膜之茉之此症眼包煉痒涙出次</ab>
+<ab xml:id="c015L02" type="column" n="L02">第ニ眼細ク成カスミテ不明及マツケ杯モ落ルモノ之</ab>
+<ab xml:id="c015L03" type="column" n="L03">此症有時ハ血集リ有時ハ血散ス治方先マツケ</ab>
+<ab xml:id="c015L04" type="column" n="L04">ヲ皆ヌケ火針ヲアテヽ而此茉用ヘシ</ab>
+<ab xml:id="c015L05" type="column" n="L05">實梅丹</ab>
+<ab xml:id="c015L06" type="column" n="L06">梅乾之肉ヲ取銅ノ板ニヌリ付テ三十日程置則</ab>
+<ab xml:id="c015L07" type="column" n="L07">録青出其物ヲ取末ニシ蜜和用</ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">大辰砂散　是ハ風毒腫之茉之此症爪邪ニアタリテ</ab>
+<ab xml:id="c016R02" type="column" n="R02">致所也眼包大ニ腫痛外内上下左右ヨリ指出テ悪</ab>
+<ab xml:id="c016R03" type="column" n="R03">血ノ寄㕝眼中ニ朱ヲ入タル如クヤニノ出テ膿ノコトシ泪</ab>
+<ab xml:id="c016R04" type="column" n="R04">ハ熱湯之如ク頭痛難忍即體發熱炭火ノ如</ab>
+<ab xml:id="c016R05" type="column" n="R05">シ此症火針切刀等ヲ忌法専洗藥ヲ用ヨ痛不止</ab>
+<ab xml:id="c016R06" type="column" n="R06">則開茉ヲ以テ血留シ指茉ニテ痛ヲ治</ab>
+<ab xml:id="c016R07" type="column" n="R07">大辰砂散</ab>
+<ab xml:id="c016L01" type="column" n="L01">辰砂　寒水石　石膏　黄石　明石<hi rend="bracketed">各大</hi>　明礬</ab>
+<ab xml:id="c016L02" type="column" n="L02">葛粉<hi rend="bracketed">各中</hi>　滑石　雀石　烟硝<hi rend="bracketed">各小</hi>　龍脳　广香<hi rend="bracketed">各少</hi></ab>
+<ab xml:id="c016L03" type="column" n="L03">以上十二味細末シ用</ab>
+<ab xml:id="c016L04" type="column" n="L04">内藥三黄湯</ab>
+<ab xml:id="c016L05" type="column" n="L05">黄芩　黄連　大黄　山梔　防爪　荊芥</ab>
+<ab xml:id="c016L06" type="column" n="L06">薄苛　當皈　川芎　石膏　羌活　独活</ab>
+<ab xml:id="c016L07" type="column" n="L07">白芷　細辛　紫根　右十五味煎服<hi rend="bracketed">各ホ分</hi></ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">集愈洗眼湯</ab>
+<ab xml:id="c017R02" type="column" n="R02">薄苛　明礬　石膏　黄連　葛根　川芎</ab>
+<ab xml:id="c017R03" type="column" n="R03">山梔<hi rend="bracketed">各ホ分</hi>　甘<unclear>艸</unclear><hi rend="bracketed">少</hi>　右煎洗尤少サメ方ニ風眼外症一</ab>
+<ab xml:id="c017R04" type="column" n="R04">切ノ膜目ニ用</ab>
+<ab xml:id="c017R05" type="column" n="R05">關藥</ab>
+<ab xml:id="c017R06" type="column" n="R06">黄芩　黄連　大黄　山梔　右四味末シ飯ノ糊ニテ</ab>
+<ab xml:id="c017R07" type="column" n="R07">ネリ合セ紙長サ六寸五分幅一寸ニ右ノ茉ヲ付両肩ニ</ab>
+<ab xml:id="c017L01" type="column" n="L01">貼ヲ神効之</ab>
+<ab xml:id="c017L02" type="column" n="L02">塗藥</ab>
+<ab xml:id="c017L03" type="column" n="L03">秦皮　决明子　百木皮　黄連　山梔</ab>
+<ab xml:id="c017L04" type="column" n="L04">石膏<hi rend="bracketed">各ホ分</hi>　右剤調合水煎シ目ノ上ニ塗ルヘシ一切</ab>
+<ab xml:id="c017L05" type="column" n="L05">眼病痛ヲ治ス</ab>
+<ab xml:id="c017L06" type="column" n="L06">肉退散　是ハ大翳ノ茉ナリ此症常ノ膜ヲ煩テ其</ab>
+<ab xml:id="c017L07" type="column" n="L07">不愈目頭ヨリ外肉出テ瞳子ニ吸付入ル之治法掛針</ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">ニカケ鋏ニテ切其アトニアツ金ヲアテ肉退散ヲ用ヘシ</ab>
+<ab xml:id="c018R02" type="column" n="R02">肉退散</ab>
+<ab xml:id="c018R03" type="column" n="R03">明礬<hi rend="bracketed">大</hi>　明<unclear>朱</unclear>　牡蠣　鹿角霜<hi rend="bracketed">各ホ分</hi>　真<unclear>羽</unclear></ab>
+<ab xml:id="c018R04" type="column" n="R04">木賊<hi rend="bracketed">各黒焼</hi>　旦礬　丁フナ　以上八味極末ニシ用ユ</ab>
+<ab xml:id="c018R05" type="column" n="R05">洗藥之方</ab>
+<ab xml:id="c018R06" type="column" n="R06">明礬　芍藥　地黄<hi rend="bracketed">各等分</hi>　右三味湯ニ振出用目蛭</ab>
+<ab xml:id="c018R07" type="column" n="R07">或目茸ニ</ab>
+<ab xml:id="c018L01" type="column" n="L01">六物湯　是ハ大膜内茉也</ab>
+<ab xml:id="c018L02" type="column" n="L02">當皈　川芎　芍茉　地黄　人参　甘艸　右調合煎服</ab>
+<ab xml:id="c018L03" type="column" n="L03">三味散　目蛭切藥</ab>
+<ab xml:id="c018L04" type="column" n="L04">塩<hi rend="bracketed">土器ニ入七度｜焼用</hi>　明礬　旦礬</ab>
+<ab xml:id="c018L05" type="column" n="L05">已上三味研細而用　洗ハ大膜ノ方ヲ用</ab>
+<ab xml:id="c018L06" type="column" n="L06">白芷散　悪血ヲ退拂去痛ヲ止此方目茸ニモ吉用之</ab>
+<ab xml:id="c018L07" type="column" n="L07">白芷　紅花　川芎　柴胡　前胡　大黄　黄芩</ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01">茜根　蟬脱　右調合煎用</ab>
+<ab xml:id="c019R02" type="column" n="R02">鳥衣散　是ハ目茸之茉目茸ハ黒眼ヨリ</ab>
+<ab xml:id="c019R03" type="column" n="R03">出ル肉也針金ヲ忌早此藥ヲ用</ab>
+<ab xml:id="c019R04" type="column" n="R04">鳥衣散方</ab>
+<ab xml:id="c019R05" type="column" n="R05">石膏　黄石　栝蔞根<hi rend="bracketed">各大</hi>　明礬　芦眼石</ab>
+<ab xml:id="c019R06" type="column" n="R06">白粉　塩消　明朱<hi rend="bracketed">各中</hi>　辰砂<hi rend="bracketed">少</hi>　右十味細末</ab>
+<ab xml:id="c019R07" type="column" n="R07">用洗茉ハ大膜ノ方用内茉加味三黄湯ヲ與フ</ab>
+<ab xml:id="c019L01" type="column" n="L01">广香散　藤之茉也此症法針焼金忌程ス</ab>
+<ab xml:id="c019L02" type="column" n="L02">キテヌル金アツ金ヲ用又悪血ヲ取ル内茉ハ白</ab>
+<ab xml:id="c019L03" type="column" n="L03">芷湯洗茉集愈洗眼湯</ab>
+<ab xml:id="c019L04" type="column" n="L04">广香散</ab>
+<ab xml:id="c019L05" type="column" n="L05">辰砂　鵬砂　蛇含石　雲母　明礬　射香</ab>
+<ab xml:id="c019L06" type="column" n="L06">竜脳　樟脳　牡蠣<hi rend="bracketed">各ホ分</hi>　右九味細ニ研用</ab>
+<ab xml:id="c019L07" type="column" n="L07">牛黄散<unclear>縛</unclear>膜之藥也此症大方爪眼ニ似タリ故指茉</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01">洗茉内茉等此爪毒膜ノ方ヲ用ユ尤針焼金ヲ忌</ab>
+<ab xml:id="c020R02" type="column" n="R02">牛黄散</ab>
+<ab xml:id="c020R03" type="column" n="R03">黄石　葛粉　牛黄　乳石　麒麟血<hi rend="bracketed">各ホ分</hi></ab>
+<ab xml:id="c020R04" type="column" n="R04">右五味細研以管鼻中ニ吹入眼包和開キ安シ</ab>
+<ab xml:id="c020R05" type="column" n="R05">五百散　閉膜之茉之此症眼中少シ赤ク常ニ</ab>
+<ab xml:id="c020R06" type="column" n="R06">脂ヲ出シ目必閉スル金ヲ用膜筋出ハアツ金ヲ用</ab>
+<ab xml:id="c020R07" type="column" n="R07">五百散</ab>
+<ab xml:id="c020L01" type="column" n="L01">石膏<hi rend="bracketed">大</hi>　滑石　鹿角　竜脳<hi rend="bracketed">各中</hi>　塩硝<hi rend="bracketed">少</hi></ab>
+<ab xml:id="c020L02" type="column" n="L02">右細末ニシ研用内茉白芷湯ヲ与フ洗茉菜種ヲ煎シ用ヘシ神効</ab>
+<ab xml:id="c020L03" type="column" n="L03">金竜香　虚眼之茉也白膜云此症ヌル金ヲ用</ab>
+<ab xml:id="c020L04" type="column" n="L04"><unclear>薤</unclear>仁<hi rend="bracketed">加巴豆取｜油中</hi>　貝母　真珠　广香　代赭石　黄柏<hi rend="bracketed">各大</hi></ab>
+<ab xml:id="c020L05" type="column" n="L05">熊膽<hi rend="bracketed">中</hi>　竜脳<hi rend="bracketed">少</hi>　塩硝</ab>
+<ab xml:id="c020L06" type="column" n="L06">右九味細末蜜和シ用方ニ广香大トアリ春夏ハ小ニシ</ab>
+<ab xml:id="c020L07" type="column" n="L07">竜脳<hi rend="bracketed">大</hi>秋冬ハ广香<hi rend="bracketed">大</hi>竜脳<hi rend="bracketed">少</hi></ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">補元湯　虚眼之内茉也</ab>
+<ab xml:id="c021R02" type="column" n="R02">蓮肉　山茉　五味子　鹿茸　人参　黄芪</ab>
+<ab xml:id="c021R03" type="column" n="R03">白芷　木<unclear>香</unclear>　肉<unclear>蓯</unclear>蓉　紅花　當皈　川芎<hi rend="bracketed">各ホ分</hi></ab>
+<ab xml:id="c021R04" type="column" n="R04">右十二味煎用或細末ニシ蜜ニ和用ルモ吉</ab>
+<ab xml:id="c021R05" type="column" n="R05">洗茉之方</ab>
+<ab xml:id="c021R06" type="column" n="R06">桑白皮　枸杞　鹿角　右三味ホ分煎洗</ab>
+<ab xml:id="c021R07" type="column" n="R07">退血散　病ミ目ノ茉之此症爪邪ナル故針</ab>
+<ab xml:id="c021L01" type="column" n="L01">焼金ヲ忌之眼中赤痛甚シ難開泣流頭痛煩也</ab>
+<ab xml:id="c021L02" type="column" n="L02">黄柏　石膏<hi rend="bracketed">各大</hi>　朱砂　白粉　决明子　明石</ab>
+<ab xml:id="c021L03" type="column" n="L03">米粟霜<hi rend="bracketed">各中</hi>　竜脳<hi rend="bracketed">少</hi>　射香　右九味細ニ研用</ab>
+<ab xml:id="c021L04" type="column" n="L04">香蘇散</ab>
+<ab xml:id="c021L05" type="column" n="L05">紫蘇　香附　陳皮　甘艸<hi rend="bracketed">各ホ分</hi>　加味ニハ荊芥</ab>
+<ab xml:id="c021L06" type="column" n="L06">薄荷　山梔　右七味煎与フ</ab>
+<ab xml:id="c021L07" type="column" n="L07">夜叉膏　峯雲谷雲之茉此症ヌル金ヲ用</ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">悪血カレハ取此茉ニテ効ナキ時ハ外障茉カ又ハキ茉</ab>
+<ab xml:id="c022R02" type="column" n="R02">ニテ後清藥ヲ用</ab>
+<ab xml:id="c022R03" type="column" n="R03">石膏<hi rend="bracketed">大</hi>　白<unclear>亀</unclear>　鹿角　金星石　黄石<hi rend="bracketed">各中</hi>　昊天</ab>
+<ab xml:id="c022R04" type="column" n="R04">井泉石　竜脳　射香　明礬　塩消　血竭<hi rend="bracketed">各小</hi></ab>
+<ab xml:id="c022R05" type="column" n="R05">右細ニ研蜜ニ和用内茉ハ白芷湯洗茉ハ洗眼湯</ab>
+<ab xml:id="c022R06" type="column" n="R06">大脳子散　中障之茉也</ab>
+<ab xml:id="c022R07" type="column" n="R07">南星　牛黄　明石　决明子　栝蔞　石膏</ab>
+<ab xml:id="c022L01" type="column" n="L01">辰砂<hi rend="bracketed">各｜ホ分</hi>　明礬　塩硝　竜脳　射香<hi rend="bracketed">各｜少</hi>　右十一味研細用</ab>
+<ab xml:id="c022L02" type="column" n="L02"><unclear>窮</unclear>芎湯　中障之内藥</ab>
+<ab xml:id="c022L03" type="column" n="L03">川芎　當皈　白芷　沈香　香附　細辛　黄芩</ab>
+<ab xml:id="c022L04" type="column" n="L04">黄連　升广　大黄　茜根　石膏　人参　羌活</ab>
+<ab xml:id="c022L05" type="column" n="L05">獨活　荊芥　防風　葛根　山梔子　决明子　甘艸</ab>
+<ab xml:id="c022L06" type="column" n="L06">右二十一味調合煎用洗藥ハ集愈洗眼湯</ab>
+<ab xml:id="c022L07" type="column" n="L07">真珠散　外障之茉也</ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">牛黄　真珠<hi rend="bracketed">各大</hi>　牡蠣　鵬砂　貝子<hi rend="bracketed">各中</hi>　白竜</ab>
+<ab xml:id="c023R02" type="column" n="R02">蛇骨　灵天　白石脂　竜脳　射香　塩消<hi rend="bracketed">少</hi></ab>
+<ab xml:id="c023R03" type="column" n="R03">右十二味細ニ研用</ab>
+<ab xml:id="c023R04" type="column" n="R04">白香散　治同前</ab>
+<ab xml:id="c023R05" type="column" n="R05">唐土<hi rend="bracketed">大</hi>　竜脳　射香　塩消<hi rend="bracketed">各少</hi>　右四味細ニ研用</ab>
+<ab xml:id="c023R06" type="column" n="R06">清明膏　外障腐茉也</ab>
+<ab xml:id="c023R07" type="column" n="R07">南星石　牛黄<hi rend="bracketed">各大</hi>　明朱　光明丹　鵬砂<hi rend="bracketed">中</hi>　蝿<hi rend="bracketed">少</hi></ab>
+<ab xml:id="c023L01" type="column" n="L01">右六味細ニ研車广子ヲ以煉合用只シ蜜ヲ少加ル</ab>
+<ab xml:id="c023L02" type="column" n="L02">加味<unclear>窮</unclear>芎湯　外障之内藥之</ab>
+<ab xml:id="c023L03" type="column" n="L03">川芎　蘇木　紅花　當皈　大黄　木賊</ab>
+<ab xml:id="c023L04" type="column" n="L04">蔓荊　白芷　人参　芍茉　牛房子　菊花</ab>
+<ab xml:id="c023L05" type="column" n="L05">枳壳　桔梗　羌活　枸杞子<hi rend="bracketed">各十｜分</hi>　甘艸<hi rend="bracketed">少</hi>　右十七味煎与</ab>
+<ab xml:id="c023L06" type="column" n="L06">退星散　星目之藥之</ab>
+<ab xml:id="c023L07" type="column" n="L07">真珠<hi rend="bracketed">大</hi>　灵天　雀梅子　白竜　蛇骨　鹿角</ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01">牡蠣　白兎<hi rend="bracketed">少</hi>　右八味細ニ研用シラツキ目ナラハ右ノ方ニ燕ノ</ab>
+<ab xml:id="c024R02" type="column" n="R02"><unclear>番</unclear>ヲ黒焼ニシ加用</ab>
+<ab xml:id="c024R03" type="column" n="R03">退瘡散　目瘡之茉</ab>
+<ab xml:id="c024R04" type="column" n="R04">白粉　朱　明礬　芥葉霜<hi rend="bracketed">各ホ分</hi>　右四味細ニ研用</ab>
+<ab xml:id="c024R05" type="column" n="R05">雞冠膏　鳥目之茉之</ab>
+<ab xml:id="c024R06" type="column" n="R06">鹿角　射香　真珠　血竭　竜脳　塩硝</ab>
+<ab xml:id="c024R07" type="column" n="R07">右六味各ホ分細末ニシ雞冠ノ血ヲ取和シ用打目ニモ吉</ab>
+<ab xml:id="c024L01" type="column" n="L01">赤石散　痛眼之藥也</ab>
+<ab xml:id="c024L02" type="column" n="L02">赤石脂　代赭石　血竭　雞冠血<hi rend="bracketed">真珠ノ末ヲ浸干</hi></ab>
+<ab xml:id="c024L03" type="column" n="L03">滑石<hi rend="bracketed">各ホ分</hi>　竜脳　射香<hi rend="bracketed">各少</hi>　右七味細ニ研用内ニハ</ab>
+<ab xml:id="c024L04" type="column" n="L04">鳥貝之霜香附子仙人草之黒焼各ホ分末ニシ湯ヲ以与ヘシ</ab>
+<ab xml:id="c024L05" type="column" n="L05">三石散　内障之茉之</ab>
+<ab xml:id="c024L06" type="column" n="L06">代赭石　决明石<hi rend="bracketed">各大</hi>　赤石脂　射香<hi rend="bracketed">各少</hi>　右十味細研用</ab>
+<ab xml:id="c024L07" type="column" n="L07">補元順気湯　内障之内茉也</ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/24"/>
+<ab xml:id="c025R01" type="column" n="R01">人参　黄耆　石斛　車前　川芎　大黄</ab>
+<ab xml:id="c025R02" type="column" n="R02">麦門冬　香附　木香　當皈　山藥　蓮肉</ab>
+<ab xml:id="c025R03" type="column" n="R03">甘艸<hi rend="bracketed">各ホ分</hi>　右十三味調合煎用</ab>
+<ab xml:id="c025R04" type="column" n="R04">内障洗藥洗眼湯</ab>
+<ab xml:id="c025R05" type="column" n="R05">菊花　菜種　川芎　當皈　芍茉<hi rend="bracketed">各ホ分</hi>　右五味煎洗ベシ</ab>
+<ab xml:id="c025R06" type="column" n="R06">朱砂膏　内障針シ後ノ藥</ab>
+<ab xml:id="c025R07" type="column" n="R07">明朱　辰砂<hi rend="bracketed">各大</hi>　白粉　滑石　鹿角<hi rend="bracketed">各中</hi>　貝母</ab>
+<ab xml:id="c025L01" type="column" n="L01"><unclear>薤</unclear>仁　塩硝　竜脳　射香<hi rend="bracketed">各少</hi>　右十味細研蜜ニ和シ用</ab>
+<ab xml:id="c025L02" type="column" n="L02">白露香　一切之膜ノ目茉</ab>
+<ab xml:id="c025L03" type="column" n="L03">石膏　滑石　寒水石　明石　葛粉　栝蔞根　明凡</ab>
+<ab xml:id="c025L04" type="column" n="L04">白粉　竜石<hi rend="bracketed">各ホ分</hi>　竜脳　塩硝<hi rend="bracketed">各少</hi>　右十一味細ニ研蜜和シ用</ab>
+<ab xml:id="c025L05" type="column" n="L05">五灵膏　病ミ目膜目ノ藥之</ab>
+<ab xml:id="c025L06" type="column" n="L06">黄連<hi rend="bracketed">五両</hi>　芍茉<hi rend="bracketed">一両</hi>　防爪<hi rend="bracketed">二両</hi>　杏仁<hi rend="bracketed">一両</hi>　右四味水三</ab>
+<ab xml:id="c025L07" type="column" n="L07">升入二合煎結絹ニテ濾查ヲ去茶碗ニ入レ熊膽一分ヲ</ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">加ヘ湯煎ニシ糖ノ如ク成タル時</ab>
+<ab xml:id="c026R02" type="column" n="R02">芦肝石　鵬砂<hi rend="bracketed">各一分</hi>　竜脳　射香<hi rend="bracketed">各三朱</hi></ab>
+<ab xml:id="c026R03" type="column" n="R03">右四味細末ニシ<hi rend="bracketed">前ノ</hi>煎汁ニ入レ調和用</ab>
+<ab xml:id="c026R04" type="column" n="R04">満珠散</ab>
+<ab xml:id="c026R05" type="column" n="R05">鹿角其侭火中ニ入レ焼唐黒ヲ研カケ又火中ニ入如此</ab>
+<ab xml:id="c026R06" type="column" n="R06">スルコト数度ニシ細末ニシ用神効</ab>
+<ab xml:id="c026R07" type="column" n="R07">留泪散　是ハ常ニ涙ノ出ルヲ治ス</ab>
+<ab xml:id="c026L01" type="column" n="L01">芦馬糞霜　<unclear>丹</unclear>　蝿<hi rend="bracketed">各大</hi>　竜脳　射香<hi rend="bracketed">各少</hi></ab>
+<ab xml:id="c026L02" type="column" n="L02">右五味細研目尻ニ入テ良</ab>
+<ab xml:id="c026L03" type="column" n="L03">玉明膏　諸眼病ニ良</ab>
+<ab xml:id="c026L04" type="column" n="L04">石黄　寒水石　黄石<hi rend="bracketed">各大</hi>　鵬砂　爐肝石　熊膽</ab>
+<ab xml:id="c026L05" type="column" n="L05">真珠<hi rend="bracketed">各｜中</hi>　决明子　金箔　銀箔<hi rend="bracketed">各一枚</hi></ab>
+<ab xml:id="c026L06" type="column" n="L06">右十味細研蜜和用</ab>
+<ab xml:id="c026L07" type="column" n="L07">神効秘藏用　外障シラツキ</ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">重梅花　梨花　薄苛　黄連　防爪<hi rend="bracketed">各｜一両</hi>　山梔</ab>
+<ab xml:id="c027R02" type="column" n="R02">木賊<hi rend="bracketed">五両</hi>　右七味水三升入三合ニ煎シアケ去查熊旦<hi rend="bracketed">一朱</hi></ab>
+<ab xml:id="c027R03" type="column" n="R03">加湯煎ニシ</ab>
+<ab xml:id="c027R04" type="column" n="R04">沈香　丁子　寒水石　蛇眼石　辰砂　牛黄<hi rend="bracketed">各ホ分</hi></ab>
+<ab xml:id="c027R05" type="column" n="R05">乳石　樟脳　真珠<hi rend="bracketed">各一朱</hi>　明朱<hi rend="bracketed">三朱</hi>　白竜<hi rend="bracketed">少</hi>　灵天　竜脳</ab>
+<ab xml:id="c027R06" type="column" n="R06">射香　塩消<hi rend="bracketed">各小</hi>　右十六味細末ニシ前ノ煎汁ニ入調和</ab>
+<ab xml:id="c027R07" type="column" n="R07">若久敷物ニカ堅キ時ハ梨汁ニ和シ用一ツ目物立タニハ</ab>
+<ab xml:id="c027L01" type="column" n="L01">榎子<hi rend="bracketed">旦一粒</hi>　<unclear>間</unclear>黒<hi rend="bracketed">一粒</hi>　白兎<hi rend="bracketed">少シ</hi>　右三味研合セ用或</ab>
+<ab xml:id="c027L02" type="column" n="L02">其立タル物ノ上ヲ真綿ニテナテヽモ抜クナリ</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">此目傳集者始法人師入唐シ天竺國ヨリ傳来シ<unclear>王</unclear>ヒテ</ab>
+<ab xml:id="c028R02" type="column" n="R02">其根来覚盤上人エ御相傳有代々経年關東下野</ab>
+<ab xml:id="c028R03" type="column" n="R03">國小鹿三喜法印傳之此三喜法印モ入唐シ帰朝時西</ab>
+<ab xml:id="c028R04" type="column" n="R04">潮<unclear>臣</unclear>所ニテ秦皇末孫ニ傳之故唐土ニモ此方残リ</ab>
+<ab xml:id="c028R05" type="column" n="R05">小鹿三喜法印門人<hi rend="bracketed">小笠原貞信｜同貞長</hi><hi rend="bracketed">同六治｜影山又藏</hi><hi rend="bracketed">河崎隼太</hi></ab>
+<ab xml:id="c028R06" type="column" n="R06">此奥書ハ上ノ巻ノ傳記也依先生命退記テ此云</ab>
+<ab xml:id="c028L01" type="label" n="L01">眼科竜木論　眼科全書</ab>
+<ab xml:id="c028L02" type="label" n="L02">銀海<unclear>精</unclear>微　眼科大全</ab>
+<ab xml:id="c028L03" type="label" n="L03">眼科新書　シニシ<unclear>瑤</unclear>函</ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300054624/canvas/28"/></div></body></text></TEI>
